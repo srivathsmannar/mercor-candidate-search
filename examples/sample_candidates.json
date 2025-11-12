@@ -1,0 +1,357 @@
+[
+  {
+    "candidate_id": "candidate_001",
+    "name": "Sarah Chen",
+    "email": "sarah.chen@email.com",
+    "phone": "+1-555-0101",
+    "title": "Senior Machine Learning Engineer",
+    "summary": "Experienced ML engineer with 6+ years specializing in NLP and computer vision. Led teams in deploying production ML systems at scale.",
+    "experience_level": "senior",
+    "years_of_experience": 6,
+    "work_experience": [
+      {
+        "company": "TechCorp AI",
+        "position": "Senior ML Engineer",
+        "start_date": "2020-01",
+        "end_date": "Present",
+        "description": "Lead ML engineer for recommendation systems",
+        "responsibilities": [
+          "Designed and deployed deep learning models for user recommendations",
+          "Managed team of 3 junior ML engineers",
+          "Improved model accuracy by 25% using transformer architectures"
+        ],
+        "achievements": [
+          "Deployed models serving 10M+ users daily",
+          "Reduced inference latency by 40%"
+        ]
+      },
+      {
+        "company": "DataSolutions Inc",
+        "position": "ML Engineer",
+        "start_date": "2018-06",
+        "end_date": "2019-12",
+        "description": "Developed NLP models for text classification",
+        "responsibilities": [
+          "Built sentiment analysis models",
+          "Created data pipelines using Apache Spark",
+          "Deployed models on AWS SageMaker"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "Master of Science",
+        "field_of_study": "Computer Science - AI Track",
+        "graduation_date": "2018",
+        "gpa": 3.8
+      },
+      {
+        "institution": "UC Berkeley",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2016",
+        "gpa": 3.7
+      }
+    ],
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Computer Vision",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "SQL",
+      "Spark"
+    ],
+    "certifications": [
+      "AWS Certified Machine Learning - Specialty",
+      "TensorFlow Developer Certificate"
+    ],
+    "languages": ["English", "Mandarin"],
+    "location": "San Francisco, CA",
+    "remote_preference": true
+  },
+  {
+    "candidate_id": "candidate_002",
+    "name": "Michael Rodriguez",
+    "email": "m.rodriguez@email.com",
+    "phone": "+1-555-0102",
+    "title": "Full Stack Software Engineer",
+    "summary": "Versatile full-stack developer with 4 years of experience building scalable web applications. Strong expertise in React, Node.js, and cloud technologies.",
+    "experience_level": "mid",
+    "years_of_experience": 4,
+    "work_experience": [
+      {
+        "company": "WebStartup Co",
+        "position": "Senior Full Stack Developer",
+        "start_date": "2022-03",
+        "end_date": "Present",
+        "description": "Full stack development for SaaS platform",
+        "responsibilities": [
+          "Developed features using React and Node.js",
+          "Designed RESTful APIs and GraphQL endpoints",
+          "Implemented CI/CD pipelines with GitHub Actions"
+        ],
+        "achievements": [
+          "Reduced page load time by 50%",
+          "Built real-time collaboration features using WebSockets"
+        ]
+      },
+      {
+        "company": "Digital Agency",
+        "position": "Full Stack Developer",
+        "start_date": "2020-01",
+        "end_date": "2022-02",
+        "description": "Client project development",
+        "responsibilities": [
+          "Built responsive web applications",
+          "Integrated third-party APIs",
+          "Performed code reviews and mentored junior developers"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Texas at Austin",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2019",
+        "gpa": 3.6
+      }
+    ],
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express",
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "MongoDB",
+      "AWS",
+      "Docker",
+      "Git",
+      "REST APIs",
+      "GraphQL"
+    ],
+    "certifications": [
+      "AWS Certified Developer - Associate"
+    ],
+    "languages": ["English", "Spanish"],
+    "location": "Austin, TX",
+    "remote_preference": true
+  },
+  {
+    "candidate_id": "candidate_003",
+    "name": "Emily Watson",
+    "email": "e.watson@email.com",
+    "phone": "+1-555-0103",
+    "title": "Data Scientist",
+    "summary": "PhD in Statistics with 5 years of industry experience in data science and analytics. Expertise in predictive modeling, A/B testing, and data visualization.",
+    "experience_level": "senior",
+    "years_of_experience": 5,
+    "work_experience": [
+      {
+        "company": "FinTech Solutions",
+        "position": "Senior Data Scientist",
+        "start_date": "2021-01",
+        "end_date": "Present",
+        "description": "Lead data scientist for fraud detection",
+        "responsibilities": [
+          "Developed ML models for fraud detection with 95% accuracy",
+          "Conducted A/B tests for product features",
+          "Created dashboards and reports for stakeholders"
+        ],
+        "achievements": [
+          "Reduced false positives by 30%",
+          "Saved company $2M annually through improved fraud detection"
+        ]
+      },
+      {
+        "company": "Analytics Corp",
+        "position": "Data Scientist",
+        "start_date": "2019-06",
+        "end_date": "2020-12",
+        "description": "Predictive analytics for marketing",
+        "responsibilities": [
+          "Built customer churn prediction models",
+          "Performed statistical analysis on user behavior",
+          "Collaborated with engineering to deploy models"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "MIT",
+        "degree": "PhD",
+        "field_of_study": "Statistics",
+        "graduation_date": "2019"
+      },
+      {
+        "institution": "Cornell University",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Mathematics",
+        "graduation_date": "2014",
+        "gpa": 3.9
+      }
+    ],
+    "skills": [
+      "Python",
+      "R",
+      "SQL",
+      "Machine Learning",
+      "Statistics",
+      "Data Science",
+      "A/B Testing",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Tableau",
+      "Data Visualization",
+      "Feature Engineering"
+    ],
+    "certifications": [],
+    "languages": ["English"],
+    "location": "New York, NY",
+    "remote_preference": false
+  },
+  {
+    "candidate_id": "candidate_004",
+    "name": "James Kim",
+    "email": "james.kim@email.com",
+    "phone": "+1-555-0104",
+    "title": "DevOps Engineer",
+    "summary": "DevOps engineer with 5 years of experience in cloud infrastructure, CI/CD, and automation. Passionate about building reliable and scalable systems.",
+    "experience_level": "senior",
+    "years_of_experience": 5,
+    "work_experience": [
+      {
+        "company": "CloudNative Inc",
+        "position": "Senior DevOps Engineer",
+        "start_date": "2021-06",
+        "end_date": "Present",
+        "description": "Infrastructure and deployment automation",
+        "responsibilities": [
+          "Managed Kubernetes clusters serving 100+ microservices",
+          "Implemented Infrastructure as Code using Terraform",
+          "Set up monitoring and alerting with Prometheus and Grafana"
+        ],
+        "achievements": [
+          "Reduced deployment time from 2 hours to 15 minutes",
+          "Achieved 99.9% uptime for production systems"
+        ]
+      },
+      {
+        "company": "Tech Startup",
+        "position": "DevOps Engineer",
+        "start_date": "2019-01",
+        "end_date": "2021-05",
+        "description": "Built CI/CD pipelines and cloud infrastructure",
+        "responsibilities": [
+          "Migrated infrastructure from on-prem to AWS",
+          "Created CI/CD pipelines using Jenkins and GitLab CI",
+          "Automated server provisioning and configuration"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Georgia Institute of Technology",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2018",
+        "gpa": 3.5
+      }
+    ],
+    "skills": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Ansible",
+      "Jenkins",
+      "GitLab CI",
+      "Python",
+      "Bash",
+      "Prometheus",
+      "Grafana",
+      "Linux"
+    ],
+    "certifications": [
+      "AWS Certified Solutions Architect - Professional",
+      "Certified Kubernetes Administrator (CKA)"
+    ],
+    "languages": ["English", "Korean"],
+    "location": "Seattle, WA",
+    "remote_preference": true
+  },
+  {
+    "candidate_id": "candidate_005",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@email.com",
+    "phone": "+1-555-0105",
+    "title": "Junior Software Engineer",
+    "summary": "Recent computer science graduate with internship experience in web development. Eager to learn and contribute to challenging projects.",
+    "experience_level": "junior",
+    "years_of_experience": 1,
+    "work_experience": [
+      {
+        "company": "Tech Solutions LLC",
+        "position": "Software Engineer",
+        "start_date": "2023-06",
+        "end_date": "Present",
+        "description": "Full-stack development",
+        "responsibilities": [
+          "Developing features for web application using React and Python",
+          "Writing unit tests and participating in code reviews",
+          "Collaborating with senior engineers on design decisions"
+        ]
+      },
+      {
+        "company": "Google",
+        "position": "Software Engineering Intern",
+        "start_date": "2022-06",
+        "end_date": "2022-08",
+        "description": "Summer internship on Android team",
+        "responsibilities": [
+          "Implemented new features for Android app",
+          "Fixed bugs and improved performance",
+          "Learned Kotlin and Android development best practices"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Illinois Urbana-Champaign",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Science",
+        "graduation_date": "2023",
+        "gpa": 3.7
+      }
+    ],
+    "skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Java",
+      "Kotlin",
+      "SQL",
+      "Git",
+      "HTML/CSS",
+      "REST APIs"
+    ],
+    "certifications": [],
+    "languages": ["English", "Hindi"],
+    "location": "Chicago, IL",
+    "remote_preference": true
+  }
+]
+
